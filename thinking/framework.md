@@ -1,7 +1,7 @@
 ---
 ---
 
-# **Intentional Thinking Framework**
+# Framework
 
 ## **1. Abstract Thinking — Understand**
 

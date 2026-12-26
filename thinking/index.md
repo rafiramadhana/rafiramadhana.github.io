@@ -3,6 +3,6 @@
 
 # Thinking
 
-- [Example 1 — Career Development](example.html)
-- [Intentional Thinking Framework](framework.html)
-- [Intentional Thinking](thinking.html)
+- [Intentional thinking](intentional-thinking.html)
+- [Framework](framework.html)
+- [Example](example.html)

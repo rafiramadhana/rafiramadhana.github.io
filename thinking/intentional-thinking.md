@@ -1,16 +1,16 @@
 ---
 ---
 
-# **Intentional Thinking**
+# Intentional thinking
 
 Intentional thinking is the practice of consciously directing your decisions and actions based on what matters to you, rather than simply reacting to circumstances.
 
-# **Key Takeaways**
+## **Key Takeaways**
 
 1. Match the depth of thinking to the significance of the problem.
 2. Use structured frameworks to navigate complex and abstract problems.
 
-## **1. Categorize the Problem**
+### **1. Categorize the Problem**
 
 Not every problem deserves the same amount of cognitive effort.
 
@@ -30,7 +30,7 @@ Then determine the appropriate level of thinking:
 
 The habit worth developing is not systematically analyzing everything, but recognizing which problems deserve deeper thinking.
 
-## **2. Why Deeper Thinking Requires Frameworks**
+### **2. Why Deeper Thinking Requires Frameworks**
 
 Frameworks provide structure to problems that are otherwise difficult to reason about.
 
