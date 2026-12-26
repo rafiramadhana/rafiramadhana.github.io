@@ -47,3 +47,7 @@ Project → Epic → Task
 **Execute, Reflect, Iterate**
 
 **Principle:** Think until you have enough clarity to act. Act until you have enough feedback to refine your thinking.
+
+---
+
+**Previous** ← [Intentional thinking](intentional-thinking.html) · **Next** → [Example](example.html)

@@ -65,3 +65,7 @@ Develop a closer and more meaningful relationship with my family.
   - Arrange a family lunch this weekend.
   - Initiate casual conversations more frequently.
   - Identify activities we can enjoy together.
+
+---
+
+**Previous** ← [Framework](framework.html)

@@ -43,3 +43,7 @@ These challenges are particularly apparent in personal life. Unlike engineering,
 Frameworks help externalize, decompose, and organize our thoughts. The objective is not to find a perfect answer, but to achieve sufficient clarity to make a conscious decision.
 
 **Be intentional, not obsessive. Seek clarity, not certainty.**
+
+---
+
+**Next** → [Framework](framework.html)
