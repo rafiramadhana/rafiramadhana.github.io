@@ -1,0 +1,6 @@
+---
+---
+
+# Rafi Ramadhana
+
+- [Thinking](/thinking/)
