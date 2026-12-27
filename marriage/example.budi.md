@@ -1,5 +1,5 @@
 ---
-title: "Budi’s marriage intentions"
+title: "Budi (male)"
 ---
 
 # Our Marriage Intentions
@@ -59,4 +59,4 @@ title: "Budi’s marriage intentions"
 
 ---
 
-**Previous** ← [Marriage intentions template](template.html) · **Next** → [Ayu’s example](example.ayu.html)
+**Previous** ← [Template](template.html) · **Next** → [Ayu (female)](example.ayu.html)

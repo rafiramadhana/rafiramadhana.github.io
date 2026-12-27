@@ -37,4 +37,4 @@ Goal: Explain why we want to marry each other and what kind of life
 
 ---
 
-**Next** → [Marriage intentions template](template.html)
+**Next** → [Template](template.html)

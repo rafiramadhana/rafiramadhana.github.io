@@ -1,5 +1,5 @@
 ---
-title: "Marriage intentions template"
+title: "Template"
 ---
 
 # Our Marriage Intentions
@@ -63,4 +63,4 @@ title: "Marriage intentions template"
 
 ---
 
-**Previous** ← [Marriage plan](plan.html) · **Next** → [Budi’s example](example.budi.html)
+**Previous** ← [Marriage plan](plan.html) · **Next** → [Budi (male)](example.budi.html)
