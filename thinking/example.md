@@ -66,6 +66,8 @@ Develop a closer and more meaningful relationship with my family.
   - Initiate casual conversations more frequently.
   - Identify activities we can enjoy together.
 
+Related example: [Marriage plan](/marriage/plan.html)
+
 ---
 
 **Previous** ← [Framework](framework.html)
